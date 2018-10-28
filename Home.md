@@ -9,3 +9,4 @@
 * http://groups.geni.net/geni/wiki/InCommon/GpoLogin -> instructions on how to login to the GENI portal
 * https://pdfs.semanticscholar.org/aded/15c062772f3c2627a2525084cf3eca4f7196.pdf -> experiment analysis on tor
 * https://ohmygodel.com/publications/tortraceroutes-pets15.pdf -> how to defend tor from network adversaries
+* https://www.freehaven.net/anonbib/cache/DBLP:conf/ccs/TroncosoD09.pdf -> Bayesian traffic analysis

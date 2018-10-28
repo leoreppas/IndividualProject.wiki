@@ -1,0 +1,10 @@
+Welcome to the IndividualProject wiki!
+
+References list:
+https://github.com/tfukui95/tor-experiment -> very useful!
+https://github.com/torps/torps -> very complex tor ps but useful ideas
+https://witestlab.poly.edu/blog/de-anonymizing-tor-traffic-with-website-fingerprinting -> setting up a tor network on GENI for running experiments
+https://witestlab.poly.edu/blog/anonymous-routing-of-network-traffic-using-tor -> step by step TOR network setup
+https://identity.ncsa.illinois.edu/login -> needed to sign up to gain access to GENI portal
+http://groups.geni.net/geni/wiki/InCommon/GpoLogin -> instructions on how to login to the GENI portal
+https://pdfs.semanticscholar.org/aded/15c062772f3c2627a2525084cf3eca4f7196.pdf -> experiment analysis on tor

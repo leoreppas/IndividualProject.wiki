@@ -10,3 +10,4 @@
 * https://pdfs.semanticscholar.org/aded/15c062772f3c2627a2525084cf3eca4f7196.pdf -> experiment analysis on tor
 * https://ohmygodel.com/publications/tortraceroutes-pets15.pdf -> how to defend tor from network adversaries
 * https://www.freehaven.net/anonbib/cache/DBLP:conf/ccs/TroncosoD09.pdf -> Bayesian traffic analysis
+* https://www.eff.org/torchallenge/what-is-tor.html -> what is a TOR relay

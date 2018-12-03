@@ -11,3 +11,5 @@
 * https://ohmygodel.com/publications/tortraceroutes-pets15.pdf -> how to defend tor from network adversaries
 * https://www.freehaven.net/anonbib/cache/DBLP:conf/ccs/TroncosoD09.pdf -> Bayesian traffic analysis
 * https://www.eff.org/torchallenge/what-is-tor.html -> what is a TOR relay
+* https://tor.stackexchange.com/questions/423/what-are-good-explanations-for-relay-flags -> Relay flags
+* https://metrics.torproject.org/relayflags.html -> Relay flags with metrics from live network

@@ -16,5 +16,5 @@
 * https://petsymposium.org/2010/papers/hotpets10-Bauer.pdf -> path length performance and security balance
 * https://gitweb.torproject.org/torspec.git/plain/path-spec.txt -> TOR path specification
 * https://gitweb.torproject.org/torspec.git/plain/guard-spec.txt -> Guard specification page
-* https://gitweb.torproject.org/torspec.git/plain/dir-spec.txt -> Directory protocol specification page
+* https://gitweb.torproject.org/torspec.git/plain/dir-spec.txt -> Directory protocol specification page (line 3045)
 * https://blog.torproject.org/top-changes-tor-2004-design-paper-part-2 -> introduction of guard flag

@@ -17,3 +17,4 @@
 * https://gitweb.torproject.org/torspec.git/plain/path-spec.txt -> TOR path specification
 * https://gitweb.torproject.org/torspec.git/plain/guard-spec.txt -> Guard specification page
 * https://gitweb.torproject.org/torspec.git/plain/dir-spec.txt -> Directory protocol specification page
+* https://blog.torproject.org/top-changes-tor-2004-design-paper-part-2 -> introduction of guard flag

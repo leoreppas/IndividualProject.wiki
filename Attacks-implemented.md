@@ -1,6 +1,4 @@
 # Attack Model List
-* Bayesian traffic analysis
-* Network attacks
-* Relay attacks
-* Passive-logging attacks
-* Browser-based attacks
+* Relay attacks of realistic adversaries deploying a number of adversary nodes 
+* De-anonymization attack on a Tor Hidden Service
+* De-amnonymization attack on the users of a Tor Hidden Service

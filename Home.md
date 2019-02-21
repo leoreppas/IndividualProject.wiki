@@ -20,3 +20,4 @@
 * https://blog.torproject.org/top-changes-tor-2004-design-paper-part-2 -> introduction of guard flag
 * https://www.slideshare.net/AndreaBissoli/deanonymize-tor-hidden-services-76327684 -> hidden services
 * https://www.robgjansen.com/publications/sniper-ndss2014.pdf -> sniper attack on HS
+* https://www.youtube.com/watch?v=Di7qAVidy1Y -> tor hidden services video

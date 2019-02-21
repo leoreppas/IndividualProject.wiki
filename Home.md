@@ -18,4 +18,5 @@
 * https://gitweb.torproject.org/torspec.git/plain/guard-spec.txt -> Guard specification page
 * https://gitweb.torproject.org/torspec.git/plain/dir-spec.txt -> Directory protocol specification page (line 3045)
 * https://blog.torproject.org/top-changes-tor-2004-design-paper-part-2 -> introduction of guard flag
-* https://www.slideshare.net/AndreaBissoli/deanonymize-tor-hidden-services-76327684 hidden services
+* https://www.slideshare.net/AndreaBissoli/deanonymize-tor-hidden-services-76327684 -> hidden services
+* https://www.robgjansen.com/publications/sniper-ndss2014.pdf -> sniper attack on HS
